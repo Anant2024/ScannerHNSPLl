@@ -1,0 +1,123 @@
+.landing-form {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.landing-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2a4d69;
+  font-size: 22px;
+  font-weight: 600;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 30px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.landing-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 14px;
+  color: #222;
+}
+
+.landing-form input,
+.landing-form textarea,
+.landing-form select {
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.landing-form input:focus,
+.landing-form textarea:focus,
+.landing-form select:focus {
+  border: 1px solid #2a9d8f;
+  box-shadow: 0px 0px 6px rgba(42, 157, 143, 0.3);
+}
+
+.landing-form textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.landing-form button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #000000, #333333); /* black to semi-black */
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.landing-form button:hover {
+  background: linear-gradient(135deg, #111111, #444444); /* slightly lighter black shades */
+}
+
+.landing-form button:active {
+  transform: scale(0.98);
+}
+
+
+/* ✅ Responsive for tablets & mobile */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr; /* one column */
+    gap: 15px;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+
+  .landing-form {
+    padding: 20px;
+  }
+
+  .landing-form h2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-form {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .landing-form input,
+  .landing-form textarea,
+  .landing-form select {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .landing-form button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
